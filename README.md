@@ -76,8 +76,15 @@ dist/                     pacote pronto para enviar ao Claude
 - 25 informações estão marcadas `[2ª mão]`: lidas em fonte secundária, sem abrir a página original.
 - O `auditar.py` foi testado em sites de teste, não em um site público.
 
-## Créditos e licença
+## Autor
 
-`references/sugestoes/` deriva de [AndreasH96/seo-geo-consultant](https://github.com/AndreasH96/seo-geo-consultant) (MIT): veja [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). O restante do repositório ainda não tem licença própria.
+**Wescley Júnior Gonçalves Navarro**
+GitHub [@wescleyj](https://github.com/wescleyj) · [wescley.dev](https://wescley.dev) · <wescleyjnavarro@gmail.com>
 
-A pesquisa, a redação e os testes foram feitos com o Claude, a pedido de [@wescleyj](https://github.com/wescleyj).
+A pesquisa, a redação e os testes foram feitos com o Claude, a pedido e sob direção do autor.
+
+## Licença e créditos
+
+[MIT](LICENSE). Ao copiar ou redistribuir, mantenha o aviso de copyright.
+
+`references/sugestoes/` deriva de [AndreasH96/seo-geo-consultant](https://github.com/AndreasH96/seo-geo-consultant), também MIT: veja [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
