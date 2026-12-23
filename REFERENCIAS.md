@@ -1,6 +1,6 @@
 # Referências
 
-138 endereços, de 42 domínios, citados na `SKILL.md` e em `references/`. A coluna da direita mostra onde cada um aparece.
+134 endereços, de 40 domínios, citados na `SKILL.md` e em `references/`. A coluna da direita mostra onde cada um aparece.
 
 Lista gerada a partir dos arquivos. Os links externos não foram testados um a um; itens lidos só em fonte secundária levam `[2ª mão]` no texto.
 
@@ -144,7 +144,6 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 |---|---|
 | <https://github.com/ai-robots-txt/ai.robots.txt> | evidencias/buscadores.md |
 | <https://github.com/google/robotstxt> | evidencias/google.md |
-| <https://github.com/usuario> | evidencias/implementacao.md |
 
 ## yandex.com
 
@@ -174,13 +173,6 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 |---|---|
 | <https://www.justice.gov/atr/media/1398866/dl> | evidencias/mitos-e-estudos.md |
 | <https://www.justice.gov/atr/media/1398871/dl> | evidencias/mitos-e-estudos.md |
-
-## schema.org
-
-| Endereço | Citado em |
-|---|---|
-| <https://schema.org/InStock> | sugestoes/schema-templates.md |
-| <https://schema.org/NewCondition> | sugestoes/schema-templates.md |
 
 ## search.brave.com
 
@@ -333,12 +325,6 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 | Endereço | Citado em |
 |---|---|
 | <https://www.tryprofound.com/blog/ai-platform-citation-patterns> | sugestoes/geo-optimization.md |
-
-## twitter.com
-
-| Endereço | Citado em |
-|---|---|
-| <https://twitter.com/yourhandle> | sugestoes/nextjs-implementation.md, sugestoes/schema-templates.md |
 
 ## validator.schema.org
 
