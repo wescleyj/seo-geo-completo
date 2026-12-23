@@ -22,7 +22,7 @@ Para usar só em um projeto, clone em `.claude/skills/seo-geo-completo` dentro d
 
 ### Claude (web, desktop e celular)
 
-1. Baixe o `seo-geo-completo.skill` na página de [Releases](https://github.com/wescleyj/seo-geo-completo/releases).
+1. Baixe o [`dist/seo-geo-completo.skill`](dist/seo-geo-completo.skill) deste repositório (botão de download na página do arquivo).
 2. Ative a execução de código (Settings > Capabilities).
 3. Em Customize > Skills, clique em "+" e envie o arquivo. Se o seletor não aceitar `.skill`, renomeie para `.zip`.
 
@@ -62,6 +62,7 @@ SKILL.md                  regras O, P e S
 references/evidencias/    pesquisa com fontes (Google, Bing, outros buscadores, IA, Cloudflare, mitos, implementação)
 references/sugestoes/     material complementar (checklists, GEO, Next.js, schemas)
 scripts/                  auditar.py e indexnow.py
+dist/                     pacote pronto para enviar ao Claude
 ```
 
 ## Documentação
