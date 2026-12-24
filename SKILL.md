@@ -19,12 +19,12 @@ O e P vencem S. `[Bing]` marca o que está nas diretrizes do Bing: https://www.b
 
 ### Rastrear e indexar
 - **O1** Link é `<a href>` com texto que faz sentido sozinho ("Leia mais" não serve). Toda página importante recebe link interno. https://developers.google.com/search/docs/crawling-indexing/links-crawlable
-- **O2** Texto principal, links, title, canonical e JSON-LD já vêm no HTML do servidor: o Bing pede, e a maioria dos robôs de IA medidos não executa JavaScript. [Bing] · https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
+- **O2** Texto principal, links, title, canonical e JSON-LD já vêm no HTML que o servidor entrega (SSR, SSG ou pré-renderização valem): o Bing pede, e a maioria dos robôs de IA medidos não executa JavaScript. [Bing] · https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
 - **O3** 200 para o que vale, 404/410 para o que não existe, 301/308 direto ao destino quando muda de endereço. 302 só em desvio temporário (no Bing, menos de 2 dias). https://developers.google.com/crawling/docs/troubleshooting/http-status-codes
 - **O4** robots.txt controla rastreamento, não indexação. Texto puro, até 500 KiB, com a linha `Sitemap:`. Cada robô segue um grupo só: o que cita seu nome ou, na falta dele, o `*`. https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec
 - **O5** Para tirar do índice: `noindex` em página rastreável, ou senha. https://developers.google.com/search/docs/crawling-indexing/robots/intro
 - **O6** Sitemap só com URLs canônicas que respondem 200, `lastmod` da mudança real, até 50 mil URLs ou 50 MB, enviado ao Search Console e ao Bing Webmaster Tools. https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
-- **O7** IndexNow a cada publicação, só com o que foi criado, alterado, redirecionado ou removido (`scripts/indexnow.py`). O Crawler Hints da Cloudflare não cobre HTML na configuração padrão. https://www.indexnow.org/faq
+- **O7** IndexNow a cada publicação, para o Bing e os outros participantes (o Google não é um deles), só com o que foi criado, alterado, redirecionado ou removido (`scripts/indexnow.py`). O Crawler Hints da Cloudflare não cobre HTML na configuração padrão. https://www.indexnow.org/faq
 - **O8** O Googlebot lê os primeiros 2 MB de cada arquivo: title, canonical, JSON-LD e texto vêm cedo. https://developers.google.com/search/docs/crawling-indexing/googlebot
 - **O9** CDN, firewall e hospedagem deixam passar os robôs desejados. Confira nos eventos de segurança e nos logs, não só no robots.txt. `references/evidencias/cloudflare.md`
 - **O10** Um canonical absoluto por página, apontando para ela mesma, no `<head>` do HTML inicial, igual ao que dizem sitemap, links internos e hreflang. https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
@@ -48,7 +48,7 @@ O e P vencem S. `[Bing]` marca o que está nas diretrizes do Bing: https://www.b
 - **O24** `<title>` descritivo, conciso e único em toda página. Não há limite oficial de tamanho. https://developers.google.com/search/docs/appearance/title-link
 - **O25** Description única que resuma a página. Ausente, repetida ou curta demais pode atrapalhar [Bing]. https://developers.google.com/search/docs/appearance/snippet
 - **O26** Imagem em `<img src>`, com `alt`, nome de arquivo descritivo e texto relacionado perto. https://developers.google.com/search/docs/appearance/google-images
-- **O27** Na home, nome do site (`WebSite` com `name` e `url`) e favicon quadrado em PNG ou ICO, de preferência maior que 48x48. Só SVG não basta. https://developers.google.com/search/docs/appearance/site-names · https://developers.google.com/search/docs/appearance/favicon-in-search
+- **O27** Na home, nome do site (`WebSite` com `name` e `url`) e favicon quadrado, de preferência maior que 48x48, em PNG ou ICO (SVG não está na lista de formatos do Google). https://developers.google.com/search/docs/appearance/site-names · https://developers.google.com/search/docs/appearance/favicon-in-search
 - **O28** JSON-LD válido, do tipo certo, só com o que está visível. https://developers.google.com/search/docs/appearance/structured-data/sd-policies
 - **O29** `SoftwareApplication` e `Product` com preço e avaliação reais. Sem avaliação real, sem estrelas. https://developers.google.com/search/docs/appearance/structured-data/software-app
 - **O30** Link pago ou de afiliado com `rel="sponsored"`; link posto por usuário com `rel="ugc"`. https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
@@ -142,6 +142,7 @@ Para cada item, uma pergunta: **quem abre a página percebe diferença na tela, 
 
 | Frase | Resposta |
 |---|---|
+| "O limite do Googlebot é 15 MB, não 2 MB" | 15 MB é o padrão geral dos rastreadores do Google. O Googlebot na Busca lê os primeiros 2 MB (O8) |
 | "IA só cita conteúdo de menos de 3 meses" | Sem fonte. As páginas citadas são mais novas na média, mas a média passa de mil dias |
 | "Schema dá 3,2x mais citações" | Sem fonte. Em 1.885 páginas que ganharam schema, a Ahrefs não viu aumento |
 | "O ChatGPT usa o índice do Bing" | A OpenAI não diz isso: tem robô próprio e às vezes usa outros provedores |

@@ -1,6 +1,6 @@
 # Referências
 
-134 endereços, de 40 domínios, citados na `SKILL.md` e em `references/`. A coluna da direita mostra onde cada um aparece.
+136 endereços, de 40 domínios, citados na `SKILL.md` e em `references/`. A coluna da direita mostra onde cada um aparece.
 
 Lista gerada a partir dos arquivos. Os links externos não foram testados um a um; itens lidos só em fonte secundária levam `[2ª mão]` no texto.
 
@@ -9,6 +9,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 | Endereço | Citado em |
 |---|---|
 | <https://developers.google.com/crawling/docs/crawl-budget> | evidencias/google.md |
+| <https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers> | evidencias/google.md |
 | <https://developers.google.com/crawling/docs/google-extended> | SKILL.md, evidencias/buscadores.md, evidencias/ia-geo.md |
 | <https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec> | SKILL.md, evidencias/google.md |
 | <https://developers.google.com/crawling/docs/troubleshooting/http-status-codes> | SKILL.md, evidencias/google.md |
@@ -138,12 +139,13 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 | <https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot> | evidencias/buscadores.md |
 | <https://duckduckgo.com/duckduckgo-help-pages/results/sources> | evidencias/buscadores.md |
 
-## github.com
+## indexnow.org
 
 | Endereço | Citado em |
 |---|---|
-| <https://github.com/ai-robots-txt/ai.robots.txt> | evidencias/buscadores.md |
-| <https://github.com/google/robotstxt> | evidencias/google.md |
+| <https://www.indexnow.org/documentation> | evidencias/bing.md |
+| <https://www.indexnow.org/faq> | SKILL.md |
+| <https://www.indexnow.org/searchengines.json> | evidencias/bing.md |
 
 ## yandex.com
 
@@ -153,19 +155,19 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 | <https://yandex.com/support/webmaster/en/search-quality> | evidencias/buscadores.md |
 | <https://yandex.com/support/webmaster/en/yandex-indexing/site-indexing> | evidencias/buscadores.md |
 
+## github.com
+
+| Endereço | Citado em |
+|---|---|
+| <https://github.com/ai-robots-txt/ai.robots.txt> | evidencias/buscadores.md |
+| <https://github.com/google/robotstxt> | evidencias/google.md |
+
 ## help.openai.com
 
 | Endereço | Citado em |
 |---|---|
 | <https://help.openai.com/en/articles/12627856> | evidencias/ia-geo.md |
 | <https://help.openai.com/en/articles/9237897> | evidencias/buscadores.md, evidencias/ia-geo.md |
-
-## indexnow.org
-
-| Endereço | Citado em |
-|---|---|
-| <https://www.indexnow.org/documentation> | evidencias/bing.md |
-| <https://www.indexnow.org/faq> | SKILL.md |
 
 ## justice.gov
 

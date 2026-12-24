@@ -51,7 +51,7 @@ https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitema
 https://www.indexnow.org/documentation e /faq
 - Arquivo `{chave}.txt` na raiz (8 a 128 caracteres); POST até 10.000 URLs; 200 = recebido, 202 = chave em validação.
 - Não garante indexação nem nova visita. Enviar só mudanças reais (incluindo URLs que viraram 404/410); esperar 5 a 10 min antes de repetir.
-- Participantes listados: Amazon, Bing, Naver, Seznam, Yandex, Yep. O Google não é citado.
+- Participantes listados (https://www.indexnow.org/searchengines.json, conferido em 2026-12-24): Amazonbot, Bing, Internet Archive, Naver, Seznam, Yandex, Yep. O Google não é citado.
 - **Crawler Hints da Cloudflare não substitui um IndexNow próprio:** só avisa quando o cache responde MISS com 200, e HTML não entra no cache por padrão (aparece `DYNAMIC`). Também não avisa página removida ou movida. Detalhe em `cloudflare.md`; script em `scripts/indexnow.py`.
 
 ## Três bloqueios comuns, segundo a Microsoft

@@ -72,7 +72,7 @@ scripts/                  auditar.py e indexnow.py
 ## Limitações
 
 - Regras de busca mudam. Antes de afirmar algo ligado a data, reabra a fonte.
-- 25 informações estão marcadas `[2ª mão]`: lidas em fonte secundária, sem abrir a página original.
+- 24 informações estão marcadas `[2ª mão]`: lidas em fonte secundária, sem abrir a página original.
 - O `auditar.py` foi testado em sites de teste, não em um site público.
 
 ## Autor
