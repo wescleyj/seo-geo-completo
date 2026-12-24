@@ -1,6 +1,6 @@
 # Referências
 
-136 endereços, de 40 domínios, citados na `SKILL.md` e em `references/`. A coluna da direita mostra onde cada um aparece.
+136 endereços, de 40 domínios, citados em `references/`. A coluna da direita mostra onde cada um aparece.
 
 Lista gerada a partir dos arquivos. Os links externos não foram testados um a um; itens lidos só em fonte secundária levam `[2ª mão]` no texto.
 
@@ -10,62 +10,62 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 |---|---|
 | <https://developers.google.com/crawling/docs/crawl-budget> | evidencias/google.md |
 | <https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers> | evidencias/google.md |
-| <https://developers.google.com/crawling/docs/google-extended> | SKILL.md, evidencias/buscadores.md, evidencias/ia-geo.md |
-| <https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/crawling/docs/troubleshooting/http-status-codes> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/crawling/docs/google-extended> | evidencias/buscadores.md, evidencias/ia-geo.md, fontes.md |
+| <https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/crawling/docs/troubleshooting/http-status-codes> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/apis/indexing-api/v3/quickstart> | evidencias/google.md |
-| <https://developers.google.com/search/blog/2014/08/https-as-ranking-signal> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/blog/2014/08/https-as-ranking-signal> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/blog/2015/07/googles-handling-of-new-top-level> | evidencias/google.md |
 | <https://developers.google.com/search/blog/2019/07/a-note-on-unsupported-rules-in-robotstxt> | evidencias/google.md |
 | <https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping> | evidencias/google.md |
 | <https://developers.google.com/search/blog/2025/06/simplifying-search-results> | evidencias/google.md |
 | <https://developers.google.com/search/blog/2026/03/crawler-blog-post> | evidencias/google.md |
 | <https://developers.google.com/search/case-studies/large-images-case-study> | evidencias/mitos-e-estudos.md |
-| <https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/favicon-in-search> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/appearance/favicon-in-search> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/appearance/google-discover> | evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/google-images> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/google-images> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/appearance/page-experience> | evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/publication-dates> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/publication-dates> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/appearance/ranking-systems-guide> | evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/site-names> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/snippet> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/structured-data/article> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/site-names> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/appearance/snippet> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/appearance/structured-data/article> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/breadcrumb> | evidencias/google.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/dataset> | evidencias/google.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data> | evidencias/mitos-e-estudos.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/product-snippet> | evidencias/google.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/profile-page> | evidencias/google.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/review-snippet> | evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/structured-data/sd-policies> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/structured-data/sd-policies> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/appearance/structured-data/search-gallery> | evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/structured-data/software-app> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/appearance/title-link> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/appearance/structured-data/software-app> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/appearance/title-link> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/crawling-indexing/301-redirects> | evidencias/google.md |
 | <https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl> | evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/control-what-you-share> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/googlebot> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/control-what-you-share> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/googlebot> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading> | evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/links-crawlable> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/crawling-indexing/links-crawlable> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag> | evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/robots/intro> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/crawling-indexing/robots/intro> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/crawling-indexing/url-structure> | evidencias/google.md |
-| <https://developers.google.com/search/docs/crawling-indexing/valid-page-metadata> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/essentials/spam-policies> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/fundamentals/ai-optimization-guide> | SKILL.md, evidencias/google.md, evidencias/ia-geo.md |
-| <https://developers.google.com/search/docs/fundamentals/creating-helpful-content> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/docs/fundamentals/gen-ai-controls> | SKILL.md, evidencias/ia-geo.md |
-| <https://developers.google.com/search/docs/fundamentals/seo-starter-guide> | SKILL.md, evidencias/mitos-e-estudos.md |
+| <https://developers.google.com/search/docs/crawling-indexing/valid-page-metadata> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/essentials/spam-policies> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/fundamentals/ai-optimization-guide> | evidencias/google.md, evidencias/ia-geo.md, fontes.md |
+| <https://developers.google.com/search/docs/fundamentals/creating-helpful-content> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/docs/fundamentals/gen-ai-controls> | evidencias/ia-geo.md, fontes.md |
+| <https://developers.google.com/search/docs/fundamentals/seo-starter-guide> | evidencias/mitos-e-estudos.md, fontes.md |
 | <https://developers.google.com/search/docs/fundamentals/third-party-seo> | evidencias/google.md |
-| <https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading> | evidencias/google.md, fontes.md |
 | <https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages> | evidencias/google.md |
-| <https://developers.google.com/search/docs/specialty/international/localized-versions> | SKILL.md, evidencias/google.md |
-| <https://developers.google.com/search/updates> | SKILL.md, evidencias/google.md |
+| <https://developers.google.com/search/docs/specialty/international/localized-versions> | evidencias/google.md, fontes.md |
+| <https://developers.google.com/search/updates> | evidencias/google.md, fontes.md |
 
 ## developers.cloudflare.com
 
@@ -85,7 +85,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://ahrefs.com/blog/ai-brand-visibility-correlations/> | SKILL.md, evidencias/mitos-e-estudos.md |
+| <https://ahrefs.com/blog/ai-brand-visibility-correlations/> | evidencias/mitos-e-estudos.md, fontes.md |
 | <https://ahrefs.com/blog/ai-overview-citations-top-10/> | evidencias/ia-geo.md |
 | <https://ahrefs.com/blog/do-ai-assistants-prefer-to-cite-fresh-content/> | evidencias/ia-geo.md, sugestoes/geo-optimization.md |
 | <https://ahrefs.com/blog/how-stable-are-ai-citations/> | evidencias/ia-geo.md |
@@ -96,8 +96,8 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://arxiv.org/abs/2311.09735> | SKILL.md, evidencias/ia-geo.md, sugestoes/geo-optimization.md |
-| <https://arxiv.org/abs/2506.11097> | SKILL.md, evidencias/ia-geo.md, sugestoes/geo-optimization.md |
+| <https://arxiv.org/abs/2311.09735> | evidencias/ia-geo.md, fontes.md, sugestoes/geo-optimization.md |
+| <https://arxiv.org/abs/2506.11097> | evidencias/ia-geo.md, fontes.md, sugestoes/geo-optimization.md |
 | <https://arxiv.org/abs/2607.14447> | evidencias/ia-geo.md |
 | <https://arxiv.org/abs/2609.35077> | evidencias/ia-geo.md, sugestoes/geo-optimization.md |
 | <https://arxiv.org/abs/2610.15033> | evidencias/ia-geo.md, sugestoes/geo-optimization.md |
@@ -106,7 +106,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/> | SKILL.md, evidencias/bing.md |
+| <https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/> | evidencias/bing.md, fontes.md |
 | <https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/> | evidencias/bing.md |
 | <https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/> | evidencias/bing.md |
 | <https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/> | evidencias/bing.md |
@@ -126,9 +126,9 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://web.dev/articles/optimize-lcp> | SKILL.md, evidencias/google.md |
+| <https://web.dev/articles/optimize-lcp> | evidencias/google.md, fontes.md |
 | <https://web.dev/articles/ttfb> | evidencias/mitos-e-estudos.md |
-| <https://web.dev/articles/vitals> | SKILL.md, evidencias/google.md |
+| <https://web.dev/articles/vitals> | evidencias/google.md, fontes.md |
 | <https://web.dev/case-studies/vitals-business-impact> | evidencias/mitos-e-estudos.md |
 
 ## duckduckgo.com
@@ -144,7 +144,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 | Endereço | Citado em |
 |---|---|
 | <https://www.indexnow.org/documentation> | evidencias/bing.md |
-| <https://www.indexnow.org/faq> | SKILL.md |
+| <https://www.indexnow.org/faq> | fontes.md |
 | <https://www.indexnow.org/searchengines.json> | evidencias/bing.md |
 
 ## yandex.com
@@ -206,7 +206,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a> | SKILL.md, evidencias/bing.md |
+| <https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a> | evidencias/bing.md, fontes.md |
 
 ## datatracker.ietf.org
 
@@ -230,7 +230,7 @@ Lista gerada a partir dos arquivos. Os links externos não foram testados um a u
 
 | Endereço | Citado em |
 |---|---|
-| <https://developers.openai.com/api/docs/bots> | SKILL.md, evidencias/buscadores.md, evidencias/ia-geo.md |
+| <https://developers.openai.com/api/docs/bots> | evidencias/buscadores.md, evidencias/ia-geo.md, fontes.md |
 
 ## docs.mistral.ai
 

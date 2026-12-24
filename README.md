@@ -59,6 +59,7 @@ python3 scripts/indexnow.py --antes sitemap-antigo.xml --depois sitemap-novo.xml
 
 ```
 SKILL.md                  regras O, P e S
+references/fontes.md      URL da fonte de cada código
 references/evidencias/    pesquisa com fontes (Google, Bing, outros buscadores, IA, Cloudflare, mitos, implementação)
 references/sugestoes/     material complementar (checklists, GEO, Next.js, schemas)
 scripts/                  auditar.py e indexnow.py
